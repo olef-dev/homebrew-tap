@@ -5,21 +5,21 @@ class Ocloud < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/olef-dev/ocloud/releases/download/v4.2.0/ocloud-aarch64-apple-darwin.tar.gz"
-      sha256 "62e1f7093af4ad5301e17dee9700318f27e4f070d83b73fff9f8b9441a8b0b52"
+      url "https://github.com/olef-dev/ocloud/releases/download/v4.3.0/ocloud-aarch64-apple-darwin.tar.gz"
+      sha256 "3870cabe72600fda455b91b449ed284786ebc1aeae7c8b099c684202cf87c21d"
     else
-      url "https://github.com/olef-dev/ocloud/releases/download/v4.2.0/ocloud-x86_64-apple-darwin.tar.gz"
-      sha256 "05c24160f737e7a2ebf91a9283d39c3b2c5f04405983d107bbd0d542366b5b1b"
+      url "https://github.com/olef-dev/ocloud/releases/download/v4.3.0/ocloud-x86_64-apple-darwin.tar.gz"
+      sha256 "9eb10dc4f590c68374ffdf0b7352aaa738ddb0fd953a63c6106cf37ae6b564c0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/olef-dev/ocloud/releases/download/v4.2.0/ocloud-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "37c2b5d45b115e8fa5a7696079ef2e55ac64a99d8c3bdaca0b5cb17e185c71d2"
+      url "https://github.com/olef-dev/ocloud/releases/download/v4.3.0/ocloud-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cda33387877011b9710e00893f2d7ed328bf738af317cc45f442016ca540d573"
     else
-      url "https://github.com/olef-dev/ocloud/releases/download/v4.2.0/ocloud-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b2a61a01c3d13e9e7400ac0248e9bcb72aff3d841946bb490276eeb90c634010"
+      url "https://github.com/olef-dev/ocloud/releases/download/v4.3.0/ocloud-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6c135cff511e672c583eb6b6e28b9c534e64564f005856d9a55a5539ae9cc60e"
     end
   end
 
