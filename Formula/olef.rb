@@ -5,21 +5,21 @@ class Olef < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/olef-dev/olef/releases/download/v3.19.1/olef-aarch64-apple-darwin.tar.gz"
-      sha256 "40b13eaa62ab06346c80a0ab9a1b2601b479bd1a5822cf64efa80133e7071df7"
+      url "https://github.com/olef-dev/olef/releases/download/v3.19.2/olef-aarch64-apple-darwin.tar.gz"
+      sha256 "84a1689b5cfc1f8181630d3c121a276dd347ab63addc5396794071267a957a09"
     else
-      url "https://github.com/olef-dev/olef/releases/download/v3.19.1/olef-x86_64-apple-darwin.tar.gz"
-      sha256 "628558175ad7d24f54e37ca49638d8247e2d313dba1b6817ba5908ac55331bef"
+      url "https://github.com/olef-dev/olef/releases/download/v3.19.2/olef-x86_64-apple-darwin.tar.gz"
+      sha256 "fc188a65653c95e0344d01a5fd565bacf85418ac9fb5f0dec0a0cc9d99c1a955"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/olef-dev/olef/releases/download/v3.19.1/olef-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "542cc5221c2d7d9408c9611002cbb608026038a5bfb7ded5f3bfe6cfd7e7e7db"
+      url "https://github.com/olef-dev/olef/releases/download/v3.19.2/olef-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "192a1238ae94d7c09357db49a44d7dfb4f74224bc25b4732bee8fd8e4a167b63"
     else
-      url "https://github.com/olef-dev/olef/releases/download/v3.19.1/olef-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5998c42b3a8afc2e4b800f84dbec5c392fd0df0a2b794cff84a82df7d0269d29"
+      url "https://github.com/olef-dev/olef/releases/download/v3.19.2/olef-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "aa5fb4b160f821e72af8ab2c27c305c96f9c5c7e41c65e1653f324c2290484fc"
     end
   end
 
